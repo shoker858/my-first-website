@@ -5,9 +5,14 @@ console.log("Welcome to Moe Z Shoker's website!");
 const contactButton = document.getElementById("contactBtn");
 
 // Add an action when clicked
-contactButton.addEventListener("click", function() {
-    const whatsappURL = "https://wa.me/96181397077?text=Hi%20Shoker";
+const contactButton = document.getElementById("contactBtn");
 
+if (contactButton) {
+    contactButton.addEventListener("click", function() {
+        window.location.href =
+            "https://wa.me/96181397077?text=Hi%20Shoker";
+    });
+}
     window.open(whatsappURL, "_blank");
 });
 });// Scroll reveal animation
