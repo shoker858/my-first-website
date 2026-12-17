@@ -1,27 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><link rel="stylesheet" href="style.css">    <meta charset="UTF-8">
+
+<head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moe Z Shoker | Developer</title>
+
+    <title>Moe Z Shoker | Digital Portfolio</title>
+
+    <meta name="description" content="The personal portfolio of Moe Z Shoker, exploring technology, creativity and digital innovation.">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to My Website!</h1>
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">MZS<span>.</span></a>
 
-    <h2>I'm Moe Z Shoker</h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>
-        Welcome to my first website.
-        I'm learning web development and programming.
-    </p>
+    <!-- HERO SECTION -->
+    <main>
 
-    <h3>About Me</h3>
+        <section id="home" class="hero">
 
-    <p>
-        I'm passionate about technology,
-        creativity, and building things online.
-    </p>
- <button id="contactBtn">Contact Me</button>
-<script src="script.js"></script>
+            <p class="intro">WELCOME TO MY DIGITAL WORLD</p>
+
+            <h1>
+                Moe Z Shoker
+                <span>Beyond the Ordinary.</span>
+            </h1>
+
+            <p class="hero-description">
+                Exploring technology, building digital experiences,
+                and turning creative ideas into reality.
+            </p>
+
+            <a href="#projects" class="primary-btn">
+                Explore My Work
+            </a>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section">
+
+            <p class="section-label">01 / ABOUT</p>
+
+            <h2>Who Am I?</h2>
+
+            <p>
+                I'm Moe Z Shoker, an aspiring web developer
+                passionate about technology, innovation,
+                creativity and continuous learning.
+
+                My goal is to build meaningful digital
+                experiences and develop solutions that
+                make a difference.
+            </p>
+
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section">
+
+            <p class="section-label">02 / EXPERTISE</p>
+
+            <h2>My Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">GitHub</div>
+            </div>
+
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section">
+
+            <p class="section-label">03 / PORTFOLIO</p>
+
+            <h2>Selected Projects</h2>
+
+            <div class="project-card">
+                <h3>My First Website</h3>
+
+                <p>
+                    My first journey into web development,
+                    built using HTML, CSS and JavaScript.
+                </p>
+
+                <span>HTML · CSS · JavaScript</span>
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section">
+
+            <p class="section-label">04 / GET IN TOUCH</p>
+
+            <h2>Let's Build Something.</h2>
+
+            <p>
+                Have an idea or a project?
+                Let's make it happen.
+            </p>
+
+            <button id="contactBtn">
+                Say Hello
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Moe Z Shoker. All rights reserved.</p>
+        <p>Beyond the Ordinary.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
