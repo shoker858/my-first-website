@@ -7,4 +7,26 @@ const contactButton = document.getElementById("contactBtn");
 // Add an action when clicked
 contactButton.addEventListener("click", function() {
     alert("Thanks for visiting my website! Welcome aboard.");
+});// Scroll reveal animation
+const revealElements = document.querySelectorAll(
+    "section, .project-card, .skill-card"
+);
+
+const revealObserver = new IntersectionObserver(
+    function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    },
+    {
+        threshold: 0.15
+    }
+);
+
+revealElements.forEach(function(element) {
+    element.classList.add("reveal");
+    revealObserver.observe(element);
 });
