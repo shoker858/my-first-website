@@ -6,7 +6,10 @@ const contactButton = document.getElementById("contactBtn");
 
 // Add an action when clicked
 contactButton.addEventListener("click", function() {
-    alert("Thanks for visiting my website! Welcome aboard.");
+    const whatsappURL = "https://wa.me/96181397077?text=Hi%20Shoker";
+
+    window.open(whatsappURL, "_blank");
+});
 });// Scroll reveal animation
 const revealElements = document.querySelectorAll(
     "section, .project-card, .skill-card"
