@@ -1,0 +1,62 @@
+/* General settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101010;
+    color: #F0EEE9;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Main heading */
+h1 {
+    font-size: 42px;
+    color: #D0D0D0;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #FFFFFF;
+}
+
+h3 {
+    font-size: 22px;
+    color: #A7A7A7;
+    margin-top: 45px;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs */
+p {
+    color: #B5B5B5;
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto 15px;
+}
+
+/* Contact button */
+button {
+    background-color: #D0D0D0;
+    color: #101010;
+    border: none;
+    padding: 14px 30px;
+    margin-top: 30px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #FFFFFF;
+    transform: translateY(-3px);
+}
