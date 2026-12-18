@@ -9,8 +9,14 @@ const contactButton = document.getElementById("contactBtn");
 
 if (contactButton) {
     contactButton.addEventListener("click", function() {
-        window.location.href =
-            "https://wa.me/96181397077?text=Hi%20Shoker";
+        const phone = "96181397077";
+
+        const message = "Hi Shoker! I visited your portfolio and I'd like to get in touch with you.";
+
+        const whatsappURL =
+            "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+
+        window.location.href = whatsappURL;
     });
 }
     window.open(whatsappURL, "_blank");
