@@ -1,27 +1,27 @@
-// Welcome message
 console.log("Welcome to Moe Z Shoker's website!");
 
-// Find the contact button
-const contactButton = document.getElementById("contactBtn");
+// WHATSAPP CONTACT BUTTONS
+const contactButtons = document.querySelectorAll(
+    "#contactBtn, #whatsappBtn"
+);
 
-// Add an action when clicked
-const contactButton = document.getElementById("contactBtn");
+contactButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
 
-if (contactButton) {
-    contactButton.addEventListener("click", function() {
         const phone = "96181397077";
 
-        const message = "Hi Shoker! I visited your portfolio and I'd like to get in touch with you.";
+        const message =
+            "Hi Shoker! I visited your portfolio and I'd like to get in touch with you.";
 
         const whatsappURL =
-            "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+            "https://wa.me/" + phone +
+            "?text=" + encodeURIComponent(message);
 
         window.location.href = whatsappURL;
     });
-}
-    window.open(whatsappURL, "_blank");
 });
-});// Scroll reveal animation
+
+// SCROLL REVEAL ANIMATION
 const revealElements = document.querySelectorAll(
     "section, .project-card, .skill-card"
 );
