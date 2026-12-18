@@ -7,7 +7,6 @@ const contactButtons = document.querySelectorAll(
 
 contactButtons.forEach(function(button) {
     button.addEventListener("click", function() {
-
         const phone = "96181397077";
 
         const message =
@@ -44,3 +43,48 @@ revealElements.forEach(function(element) {
     element.classList.add("reveal");
     revealObserver.observe(element);
 });
+
+// TYPING ANIMATION
+const typingElement = document.getElementById("typing");
+
+const typingWords = [
+    "Web Developer",
+    "Creative Thinker",
+    "Digital Creator"
+];
+
+let wordIndex = 0;
+let letterIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+    if (!typingElement) return;
+
+    const currentWord = typingWords[wordIndex];
+
+    if (deleting) {
+        letterIndex--;
+    } else {
+        letterIndex++;
+    }
+
+    typingElement.textContent =
+        currentWord.substring(0, letterIndex);
+
+    let speed = deleting ? 50 : 100;
+
+    if (!deleting && letterIndex === currentWord.length) {
+        deleting = true;
+        speed = 1500;
+    } else if (deleting && letterIndex === 0) {
+        deleting = false;
+        wordIndex = (wordIndex + 1) % typingWords.length;
+        speed = 400;
+    }
+
+    setTimeout(typeEffect, speed);
+}
+
+if (typingElement) {
+    typeEffect();
+}
