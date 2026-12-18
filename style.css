@@ -385,3 +385,65 @@ body > * {
         animation: none;
     }
 }
+/* PREMIUM HOVER EFFECTS */
+
+/* SKILL CARDS */
+.skill-card {
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 35px rgba(80, 70, 255, 0.25);
+    border-color: rgba(100, 100, 255, 0.6);
+}
+
+/* PROJECT CARD */
+.project-card {
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 170, 255, 0.2);
+}
+
+/* BUTTONS */
+.primary-btn {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background 0.3s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(80, 70, 255, 0.4);
+}
+
+/* NAVIGATION LINKS */
+.nav-links a {
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #8b82ff;
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    .skill-card,
+    .project-card,
+    .primary-btn,
+    .nav-links a {
+        transition: none;
+    }
+
+    .skill-card:hover,
+    .project-card:hover,
+    .primary-btn:hover {
+        transform: none;
+    }
+}
